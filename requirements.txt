@@ -1,0 +1,6 @@
+
+
+SpeechRecognition==3.10.4   # speech-to-text (Google + offline Sphinx)
+pyttsx3==2.90               # text-to-speech (offline, cross-platform)
+PyAudio==0.2.14             # microphone input (required by SpeechRecognition)
+
